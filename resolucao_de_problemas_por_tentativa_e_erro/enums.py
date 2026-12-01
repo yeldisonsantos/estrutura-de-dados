@@ -9,7 +9,7 @@ class Marca(Enum):
         BECO = 4
 
 class Objeto(IntEnum): # enum dos emojis/simbolos que aparecerao no print
-        RATO = 9786
-        PAREDE = 9608
+        RATO = 9785
+        PAREDE = 9600
         VISITADA = 8226
         BECO = 10303

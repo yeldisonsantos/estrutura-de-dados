@@ -1,9 +1,7 @@
 import pytest
+from enums import Marca, n
 import labir
-import resolucao
-from enums import Marca
-
-n = labir.n
+# import resolucao
 
 def test_tamanho_labirinto():
     L = [[Marca.LIVRE for _ in range(n)] for _ in range(n)]

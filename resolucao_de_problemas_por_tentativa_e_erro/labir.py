@@ -1,6 +1,6 @@
+from enums import Marca, Objeto, n
 from random import randint
 from time import sleep
-from enums import n, Marca, Objeto
 
 def gotoxy(x, y):
     print(f"\033[{y};{x}H", end="", flush=True)
